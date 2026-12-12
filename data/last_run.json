@@ -1,6 +1,6 @@
 {
-  "run_started_utc": "2026-12-12T19:18:46+00:00",
-  "run_finished_utc": "2026-12-12T19:22:25+00:00",
+  "run_started_utc": "2026-12-12T19:29:11+00:00",
+  "run_finished_utc": "2026-12-12T19:29:41+00:00",
   "day": "2026-12-12",
   "search_endpoint": "/pc/v6/jobs",
   "results_per_keyword": {
@@ -95,7 +95,7 @@
     "Schülerpraktikum": 34,
     "Ausbildung": 1
   },
-  "new_ads_kept": 160,
+  "new_ads_kept": 0,
   "new_ads_text_missing": 0,
   "errors": []
 }
