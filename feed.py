@@ -240,6 +240,18 @@ def location(item: dict) -> tuple[str, str]:
     return adr.get("ort", "") or "", adr.get("plz", "") or ""
 
 
+def clean_url(u: str | None) -> str | None:
+    """Employer link: None if it only points back to the Arbeitsagentur; add https:// if missing."""
+    if not u or not u.strip():
+        return None
+    u = u.strip()
+    if not re.match(r"https?://", u, re.I):
+        u = "https://" + u
+    if re.match(r"https?://([^/]*\.)?arbeitsagentur\.de(/|$)", u, re.I):
+        return None
+    return u
+
+
 def to_record(item: dict, detail: dict) -> dict:
     refnr = item.get("referenznummer") or item.get("refnr")
     city, plz = location(item)
@@ -248,7 +260,8 @@ def to_record(item: dict, detail: dict) -> dict:
     published = item.get("datumErsteVeroeffentlichung") \
         or (item.get("veroeffentlichungszeitraum") or {}).get("von") \
         or item.get("aktuelleVeroeffentlichungsdatum") or ""
-    ext = item.get("externeURL") or detail.get("externeURL") or detail.get("allianzpartnerUrl")
+    ext = clean_url(item.get("externeURL") or detail.get("externeURL")
+                    or detail.get("allianzpartnerUrl"))
     return {
         "refnr": refnr,
         "title": item.get("stellenangebotsTitel") or item.get("titel") or "",
