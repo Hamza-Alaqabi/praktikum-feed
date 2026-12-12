@@ -1,0 +1,101 @@
+{
+  "run_started_utc": "2026-12-12T19:18:46+00:00",
+  "run_finished_utc": "2026-12-12T19:22:25+00:00",
+  "day": "2026-12-12",
+  "search_endpoint": "/pc/v6/jobs",
+  "results_per_keyword": {
+    "Wirtschaftsingenieurwesen": {
+      "results": 112,
+      "kept_after_filter": 63
+    },
+    "Wirtschaftsingenieur": {
+      "results": 44,
+      "kept_after_filter": 24
+    },
+    "Pflichtpraktikum": {
+      "results": 84,
+      "kept_after_filter": 37
+    },
+    "Praxissemester": {
+      "results": 17,
+      "kept_after_filter": 11
+    },
+    "Industrial Engineering": {
+      "results": 11,
+      "kept_after_filter": 8
+    },
+    "Produktion": {
+      "results": 70,
+      "kept_after_filter": 44
+    },
+    "Produktionsplanung": {
+      "results": 6,
+      "kept_after_filter": 5
+    },
+    "Arbeitsvorbereitung": {
+      "results": 4,
+      "kept_after_filter": 2
+    },
+    "Fertigungsplanung": {
+      "results": 4,
+      "kept_after_filter": 4
+    },
+    "Prozessoptimierung": {
+      "results": 20,
+      "kept_after_filter": 10
+    },
+    "Lean": {
+      "results": 10,
+      "kept_after_filter": 7
+    },
+    "KVP": {
+      "results": 3,
+      "kept_after_filter": 3
+    },
+    "Operational Excellence": {
+      "results": 1,
+      "kept_after_filter": 1
+    },
+    "Qualitätsmanagement": {
+      "results": 30,
+      "kept_after_filter": 15
+    },
+    "Qualitätssicherung": {
+      "results": 28,
+      "kept_after_filter": 14
+    },
+    "Logistik": {
+      "results": 68,
+      "kept_after_filter": 23
+    },
+    "Supply Chain": {
+      "results": 26,
+      "kept_after_filter": 11
+    },
+    "Einkauf": {
+      "results": 50,
+      "kept_after_filter": 24
+    },
+    "Fabrikplanung": {
+      "results": 2,
+      "kept_after_filter": 2
+    },
+    "Digitalisierung Produktion": {
+      "results": 10,
+      "kept_after_filter": 6
+    }
+  },
+  "unique_ads_found": 369,
+  "dropped_by_title": {
+    "Trainee": 21,
+    "Werkstudent": 95,
+    "not an internship": 28,
+    "other field": 25,
+    "Abschlussarbeit": 5,
+    "Schülerpraktikum": 34,
+    "Ausbildung": 1
+  },
+  "new_ads_kept": 160,
+  "new_ads_text_missing": 0,
+  "errors": []
+}

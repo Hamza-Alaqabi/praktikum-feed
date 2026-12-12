@@ -1,0 +1,51 @@
+name: Daily internship feed
+
+on:
+  schedule:
+    - cron: "15 3 * * *"   # 03:15 UTC = 04:15 Berlin (winter) / 05:15 (summer)
+  workflow_dispatch: {}     # manual "Run workflow" button
+
+permissions:
+  contents: write   # commit data/
+  actions: write    # keep the schedule enabled
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install requests
+        run: pip install -r requirements.txt
+
+      - name: Collect new ads
+        run: python feed.py
+
+      - name: Commit data/ if it changed
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Feed update $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Keep the schedule from being paused for inactivity
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/daily.yml/enable"
