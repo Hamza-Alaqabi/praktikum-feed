@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-13T04:59:17+00:00",
-  "run_finished_utc": "2026-12-13T04:59:47+00:00",
-  "day": "2026-12-13",
+  "run_started_utc": "2026-12-14T04:58:30+00:00",
+  "run_finished_utc": "2026-12-14T04:59:05+00:00",
+  "day": "2026-12-14",
   "search_endpoint": "/pc/v6/jobs",
   "results_per_keyword": {
     "Wirtschaftsingenieurwesen": {
@@ -13,7 +13,7 @@
       "kept_after_filter": 24
     },
     "Pflichtpraktikum": {
-      "results": 75,
+      "results": 85,
       "kept_after_filter": 36
     },
     "Praxissemester": {
@@ -21,11 +21,11 @@
       "kept_after_filter": 11
     },
     "Industrial Engineering": {
-      "results": 11,
-      "kept_after_filter": 8
+      "results": 12,
+      "kept_after_filter": 9
     },
     "Produktion": {
-      "results": 70,
+      "results": 69,
       "kept_after_filter": 44
     },
     "Produktionsplanung": {
@@ -45,8 +45,8 @@
       "kept_after_filter": 10
     },
     "Lean": {
-      "results": 10,
-      "kept_after_filter": 7
+      "results": 11,
+      "kept_after_filter": 8
     },
     "KVP": {
       "results": 3,
@@ -57,23 +57,23 @@
       "kept_after_filter": 1
     },
     "Qualitätsmanagement": {
-      "results": 30,
-      "kept_after_filter": 15
+      "results": 28,
+      "kept_after_filter": 13
     },
     "Qualitätssicherung": {
-      "results": 28,
-      "kept_after_filter": 14
+      "results": 26,
+      "kept_after_filter": 12
     },
     "Logistik": {
-      "results": 68,
+      "results": 69,
       "kept_after_filter": 23
     },
     "Supply Chain": {
-      "results": 26,
+      "results": 27,
       "kept_after_filter": 11
     },
     "Einkauf": {
-      "results": 50,
+      "results": 51,
       "kept_after_filter": 24
     },
     "Fabrikplanung": {
@@ -85,17 +85,17 @@
       "kept_after_filter": 6
     }
   },
-  "unique_ads_found": 359,
+  "unique_ads_found": 369,
   "dropped_by_title": {
     "Trainee": 20,
-    "Werkstudent": 95,
+    "Werkstudent": 96,
     "not an internship": 28,
-    "other field": 25,
+    "other field": 27,
     "Abschlussarbeit": 5,
-    "Schülerpraktikum": 26,
+    "Schülerpraktikum": 34,
     "Ausbildung": 1
   },
-  "new_ads_kept": 0,
+  "new_ads_kept": 4,
   "new_ads_text_missing": 0,
   "errors": []
 }
