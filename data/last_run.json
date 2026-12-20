@@ -1,11 +1,11 @@
 {
-  "run_started_utc": "2026-12-19T03:48:40+00:00",
-  "run_finished_utc": "2026-12-19T03:49:49+00:00",
-  "day": "2026-12-19",
+  "run_started_utc": "2026-12-20T03:48:40+00:00",
+  "run_finished_utc": "2026-12-20T03:49:22+00:00",
+  "day": "2026-12-20",
   "search_endpoint": "/pc/v6/jobs",
   "results_per_keyword": {
     "Wirtschaftsingenieurwesen": {
-      "results": 111,
+      "results": 110,
       "kept_after_filter": 48
     },
     "Wirtschaftsingenieur": {
@@ -13,7 +13,7 @@
       "kept_after_filter": 16
     },
     "Pflichtpraktikum": {
-      "results": 551,
+      "results": 569,
       "kept_after_filter": 29
     },
     "Praxissemester": {
@@ -41,7 +41,7 @@
       "kept_after_filter": 1
     },
     "Prozessoptimierung": {
-      "results": 20,
+      "results": 19,
       "kept_after_filter": 8
     },
     "Lean": {
@@ -85,17 +85,17 @@
       "kept_after_filter": 7
     }
   },
-  "unique_ads_found": 835,
+  "unique_ads_found": 853,
   "dropped_by_title": {
     "Abschlussarbeit": 15,
-    "Werkstudent": 98,
+    "Werkstudent": 97,
     "Trainee": 21,
-    "other field": 45,
+    "other field": 64,
     "Ausbildung": 1,
-    "Schülerpraktikum": 491,
-    "not an internship": 13
+    "Schülerpraktikum": 490,
+    "not an internship": 14
   },
-  "new_ads_kept": 25,
+  "new_ads_kept": 0,
   "new_ads_text_missing": 0,
   "errors": []
 }
