@@ -1,51 +1,51 @@
 {
-  "run_started_utc": "2026-12-25T03:58:35+00:00",
-  "run_finished_utc": "2026-12-25T03:59:16+00:00",
-  "day": "2026-12-25",
+  "run_started_utc": "2026-12-26T03:53:19+00:00",
+  "run_finished_utc": "2026-12-26T03:53:43+00:00",
+  "day": "2026-12-26",
   "search_endpoint": "/pc/v6/jobs",
   "results_per_keyword": {
     "Wirtschaftsingenieurwesen": {
-      "results": 70,
-      "kept_after_filter": 26
+      "results": 50,
+      "kept_after_filter": 19
     },
     "Wirtschaftsingenieur": {
-      "results": 17,
-      "kept_after_filter": 9
+      "results": 10,
+      "kept_after_filter": 5
     },
     "Pflichtpraktikum": {
-      "results": 529,
-      "kept_after_filter": 21
+      "results": 80,
+      "kept_after_filter": 19
     },
     "Praxissemester": {
-      "results": 5,
-      "kept_after_filter": 2
+      "results": 3,
+      "kept_after_filter": 0
     },
     "Industrial Engineering": {
-      "results": 2,
+      "results": 0,
       "kept_after_filter": 0
     },
     "Produktion": {
-      "results": 48,
-      "kept_after_filter": 21
+      "results": 28,
+      "kept_after_filter": 16
     },
     "Produktionsplanung": {
       "results": 2,
       "kept_after_filter": 2
     },
     "Arbeitsvorbereitung": {
+      "results": 0,
+      "kept_after_filter": 0
+    },
+    "Fertigungsplanung": {
       "results": 1,
       "kept_after_filter": 1
     },
-    "Fertigungsplanung": {
-      "results": 2,
-      "kept_after_filter": 1
-    },
     "Prozessoptimierung": {
-      "results": 12,
+      "results": 13,
       "kept_after_filter": 4
     },
     "Lean": {
-      "results": 8,
+      "results": 7,
       "kept_after_filter": 4
     },
     "KVP": {
@@ -53,49 +53,49 @@
       "kept_after_filter": 0
     },
     "Operational Excellence": {
-      "results": 1,
-      "kept_after_filter": 1
+      "results": 0,
+      "kept_after_filter": 0
     },
     "Qualitätsmanagement": {
-      "results": 10,
-      "kept_after_filter": 6
-    },
-    "Qualitätssicherung": {
-      "results": 18,
+      "results": 9,
       "kept_after_filter": 5
     },
+    "Qualitätssicherung": {
+      "results": 15,
+      "kept_after_filter": 4
+    },
     "Logistik": {
-      "results": 57,
-      "kept_after_filter": 14
+      "results": 41,
+      "kept_after_filter": 10
     },
     "Supply Chain": {
-      "results": 20,
-      "kept_after_filter": 7
+      "results": 12,
+      "kept_after_filter": 5
     },
     "Einkauf": {
-      "results": 18,
-      "kept_after_filter": 4
+      "results": 10,
+      "kept_after_filter": 2
     },
     "Fabrikplanung": {
       "results": 1,
       "kept_after_filter": 0
     },
     "Digitalisierung Produktion": {
-      "results": 14,
-      "kept_after_filter": 5
+      "results": 5,
+      "kept_after_filter": 4
     }
   },
-  "unique_ads_found": 705,
+  "unique_ads_found": 209,
   "dropped_by_title": {
-    "Werkstudent": 71,
+    "Werkstudent": 55,
+    "Trainee": 7,
     "Ausbildung": 1,
-    "other field": 50,
-    "Trainee": 13,
-    "Abschlussarbeit": 5,
-    "Schülerpraktikum": 458,
-    "not an internship": 26
+    "other field": 41,
+    "Schülerpraktikum": 22,
+    "Abschlussarbeit": 2,
+    "not an internship": 22
   },
-  "new_ads_kept": 4,
+  "new_ads_kept": 0,
   "new_ads_text_missing": 0,
   "errors": []
 }
