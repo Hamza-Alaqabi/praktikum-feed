@@ -1,31 +1,31 @@
 {
-  "run_started_utc": "2026-12-26T03:53:19+00:00",
-  "run_finished_utc": "2026-12-26T03:53:43+00:00",
-  "day": "2026-12-26",
+  "run_started_utc": "2026-12-27T03:56:48+00:00",
+  "run_finished_utc": "2026-12-27T03:57:13+00:00",
+  "day": "2026-12-27",
   "search_endpoint": "/pc/v6/jobs",
   "results_per_keyword": {
     "Wirtschaftsingenieurwesen": {
-      "results": 50,
-      "kept_after_filter": 19
+      "results": 49,
+      "kept_after_filter": 18
     },
     "Wirtschaftsingenieur": {
       "results": 10,
       "kept_after_filter": 5
     },
     "Pflichtpraktikum": {
-      "results": 80,
-      "kept_after_filter": 19
+      "results": 56,
+      "kept_after_filter": 17
     },
     "Praxissemester": {
       "results": 3,
       "kept_after_filter": 0
     },
     "Industrial Engineering": {
-      "results": 0,
+      "results": 1,
       "kept_after_filter": 0
     },
     "Produktion": {
-      "results": 28,
+      "results": 26,
       "kept_after_filter": 16
     },
     "Produktionsplanung": {
@@ -57,7 +57,7 @@
       "kept_after_filter": 0
     },
     "Qualitätsmanagement": {
-      "results": 9,
+      "results": 8,
       "kept_after_filter": 5
     },
     "Qualitätssicherung": {
@@ -65,12 +65,12 @@
       "kept_after_filter": 4
     },
     "Logistik": {
-      "results": 41,
+      "results": 39,
       "kept_after_filter": 10
     },
     "Supply Chain": {
-      "results": 12,
-      "kept_after_filter": 5
+      "results": 19,
+      "kept_after_filter": 6
     },
     "Einkauf": {
       "results": 10,
@@ -85,17 +85,17 @@
       "kept_after_filter": 4
     }
   },
-  "unique_ads_found": 209,
+  "unique_ads_found": 188,
   "dropped_by_title": {
-    "Werkstudent": 55,
+    "Werkstudent": 60,
     "Trainee": 7,
     "Ausbildung": 1,
-    "other field": 41,
-    "Schülerpraktikum": 22,
-    "Abschlussarbeit": 2,
-    "not an internship": 22
+    "other field": 21,
+    "Schülerpraktikum": 19,
+    "Abschlussarbeit": 1,
+    "not an internship": 21
   },
-  "new_ads_kept": 0,
+  "new_ads_kept": 1,
   "new_ads_text_missing": 0,
   "errors": []
 }
