@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2026-12-27T03:56:48+00:00",
-  "run_finished_utc": "2026-12-27T03:57:13+00:00",
-  "day": "2026-12-27",
+  "run_started_utc": "2026-12-28T04:04:17+00:00",
+  "run_finished_utc": "2026-12-28T04:04:43+00:00",
+  "day": "2026-12-28",
   "search_endpoint": "/pc/v6/jobs",
   "results_per_keyword": {
     "Wirtschaftsingenieurwesen": {
@@ -13,12 +13,12 @@
       "kept_after_filter": 5
     },
     "Pflichtpraktikum": {
-      "results": 56,
-      "kept_after_filter": 17
+      "results": 52,
+      "kept_after_filter": 15
     },
     "Praxissemester": {
-      "results": 3,
-      "kept_after_filter": 0
+      "results": 4,
+      "kept_after_filter": 1
     },
     "Industrial Engineering": {
       "results": 1,
@@ -73,7 +73,7 @@
       "kept_after_filter": 6
     },
     "Einkauf": {
-      "results": 10,
+      "results": 11,
       "kept_after_filter": 2
     },
     "Fabrikplanung": {
@@ -85,17 +85,17 @@
       "kept_after_filter": 4
     }
   },
-  "unique_ads_found": 188,
+  "unique_ads_found": 186,
   "dropped_by_title": {
-    "Werkstudent": 60,
-    "Trainee": 7,
+    "Werkstudent": 61,
     "Ausbildung": 1,
+    "Trainee": 7,
     "other field": 21,
-    "Schülerpraktikum": 19,
+    "Schülerpraktikum": 17,
     "Abschlussarbeit": 1,
     "not an internship": 21
   },
-  "new_ads_kept": 1,
+  "new_ads_kept": 0,
   "new_ads_text_missing": 0,
   "errors": []
 }
