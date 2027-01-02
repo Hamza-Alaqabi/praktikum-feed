@@ -1,7 +1,7 @@
 {
-  "run_started_utc": "2027-01-01T04:00:05+00:00",
-  "run_finished_utc": "2027-01-01T04:00:30+00:00",
-  "day": "2027-01-01",
+  "run_started_utc": "2027-01-02T03:54:46+00:00",
+  "run_finished_utc": "2027-01-02T03:55:13+00:00",
+  "day": "2027-01-02",
   "search_endpoint": "/pc/v6/jobs",
   "results_per_keyword": {
     "Wirtschaftsingenieurwesen": {
@@ -13,7 +13,7 @@
       "kept_after_filter": 0
     },
     "Pflichtpraktikum": {
-      "results": 25,
+      "results": 26,
       "kept_after_filter": 4
     },
     "Praxissemester": {
@@ -25,8 +25,8 @@
       "kept_after_filter": 0
     },
     "Produktion": {
-      "results": 4,
-      "kept_after_filter": 3
+      "results": 5,
+      "kept_after_filter": 4
     },
     "Produktionsplanung": {
       "results": 1,
@@ -57,24 +57,24 @@
       "kept_after_filter": 1
     },
     "Qualitätsmanagement": {
-      "results": 2,
-      "kept_after_filter": 2
+      "results": 3,
+      "kept_after_filter": 3
     },
     "Qualitätssicherung": {
-      "results": 1,
-      "kept_after_filter": 0
+      "results": 3,
+      "kept_after_filter": 1
     },
     "Logistik": {
       "results": 11,
-      "kept_after_filter": 4
+      "kept_after_filter": 5
     },
     "Supply Chain": {
       "results": 46,
       "kept_after_filter": 4
     },
     "Einkauf": {
-      "results": 5,
-      "kept_after_filter": 3
+      "results": 6,
+      "kept_after_filter": 4
     },
     "Fabrikplanung": {
       "results": 0,
@@ -85,14 +85,14 @@
       "kept_after_filter": 1
     }
   },
-  "unique_ads_found": 101,
+  "unique_ads_found": 104,
   "dropped_by_title": {
-    "Werkstudent": 48,
+    "Werkstudent": 50,
     "Abschlussarbeit": 2,
     "Trainee": 3,
-    "other field": 7,
+    "other field": 6,
     "Schülerpraktikum": 17,
-    "not an internship": 3
+    "not an internship": 2
   },
   "new_ads_kept": 2,
   "new_ads_text_missing": 0,
